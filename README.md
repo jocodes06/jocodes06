@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="github-banner.png" width="100%" alt="Johanna — Building thoughtful digital experiences" />
+  <img src="banner.png" width="100%" alt="Johanna — Building thoughtful digital experiences" />
 </div>
 
 <br/>
